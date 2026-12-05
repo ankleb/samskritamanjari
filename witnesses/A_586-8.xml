@@ -1,123 +1,123 @@
 <?xml-stylesheet type="text/xsl" href="tei-to-html.xsl"?>
 <TEI xmlns="http://www.tei-c.org/ns/1.0">
-<script xmlns="http://www.w3.org/1999/xhtml" src="../lib/js/xslt-polyfill.min.js"></script>
-<teiHeader>
-  <fileDesc>
-    <titleStmt>
+  <script xmlns="http://www.w3.org/1999/xhtml" src="../lib/js/xslt-polyfill.min.js"></script>
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
 
 
-      <title>Saṃskṛtamañjarī</title>
-      <editor role="cataloguer">
-        <persName>Andrey Klebanov</persName>
-        <orgName>Universität Hamburg</orgName>
-      </editor>
-    </titleStmt>
-    <publicationStmt>
-      <publisher>TST Project</publisher>
-      <date>2026</date>
-    </publicationStmt>
-    <sourceDesc>
-      <msDesc>
-        <msIdentifier>
-          <repository>
-            <orgName>National Archives Kathmandu, Nepal</orgName>
-          </repository>
-          <idno type="shelfmark">A 586-8</idno>
-          <idno type="alternate">
-            <idno>NAK Vyākaraṇa 233</idno>
-            <idno>NAK 3.486</idno>
-          </idno>
-        </msIdentifier>
-        <msContents class="#STM">
+        <title>Saṃskṛtamañjarī</title>
+        <editor role="cataloguer">
+          <persName>Andrey Klebanov</persName>
+          <orgName>Universität Hamburg</orgName>
+        </editor>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>TST Project</publisher>
+        <date>2026</date>
+      </publicationStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <repository>
+              <orgName>National Archives Kathmandu, Nepal</orgName>
+            </repository>
+            <idno type="shelfmark">A 586-8</idno>
+            <idno type="alternate">
+              <idno>NAK Vyākaraṇa 233</idno>
+              <idno>NAK 3.486</idno>
+            </idno>
+          </msIdentifier>
+          <msContents class="#STM">
 
 
-          <summary>samskṛtamañjarī</summary>
-        </msContents>
-        <physDesc>
+            <summary>samskṛtamañjarī</summary>
+          </msContents>
+          <physDesc>
 
 
-          <objectDesc form="baad" rend="manuscript">
-            <supportDesc material="paper">
+            <objectDesc form="baad" rend="manuscript">
+              <supportDesc material="paper">
 
 
-              <support>
+                <support>
 
-              </support>
-              <extent>
-                <measure unit="folio" quantity="11"/>
-                <dimensions type="object" unit="mm">
-
-
-                </dimensions>
-                <dimensions type="leaf" unit="mm">
+                </support>
+                <extent>
+                  <measure unit="folio" quantity="11"/>
+                  <dimensions type="object" unit="mm">
 
 
-                  <width quantity="22.3"/>
-                  <height quantity="10.5"/>
-                </dimensions>
-                <dimensions type="written" unit="mm">
+                  </dimensions>
+                  <dimensions type="leaf" unit="mm">
 
 
-                </dimensions>
-              </extent>
-              <foliation>top left hand margin of each verso: samskṛ°maṃ° + folio number
-                bottom right hand margin of each verso: rāmaḥ + folio number</foliation>
-            </supportDesc>
-            <layoutDesc>
-
-            </layoutDesc>
-          </objectDesc>
-          <handDesc/>
-          <additions>
-          </additions>
-          <bindingDesc>
-            <binding>
-
-              <decoNote type="stringhole">
-                <measure unit="stringhole"/>
-              </decoNote>
-            </binding>
-          </bindingDesc>
-        </physDesc>
-        <history>
+                    <width quantity="22.3"/>
+                    <height quantity="10.5"/>
+                  </dimensions>
+                  <dimensions type="written" unit="mm">
 
 
-          <origin>
-            <origDate calendar="gregorian"/>
+                  </dimensions>
+                </extent>
+                <foliation>top left hand margin of each verso: samskṛ°maṃ° + folio number
+                  bottom right hand margin of each verso: rāmaḥ + folio number</foliation>
+              </supportDesc>
+              <layoutDesc>
 
-          </origin>
-        </history>
-        <additional>
-          <listBibl>
+              </layoutDesc>
+            </objectDesc>
+            <handDesc/>
+            <additions>
+            </additions>
+            <bindingDesc>
+              <binding>
 
-          </listBibl>
-        </additional>
-      </msDesc>
-    </sourceDesc>
-  </fileDesc>
-  <encodingDesc/>
+                <decoNote type="stringhole">
+                  <measure unit="stringhole"/>
+                </decoNote>
+              </binding>
+            </bindingDesc>
+          </physDesc>
+          <history>
 
-  <revisionDesc/>
-</teiHeader>
-<facsimile>
-</facsimile>
-<text>
-  <lg xml:id="SamMam_0.1">
-    <pb n="1v" facs="dscn0482"/>
-    <lb n="1"/>
-    <l>natvā kayościc caraṇāravindaṃ saṃbhāvya vāṇīś ca gurūpadiṣṭāḥ||</l>
-    <l>vināpi <lb n="2"/>kurvve bahubhiḥ prayāsair gīrvāṇavānīnipuṇān kiśorān||1||</l>
-  </lg>
-  <p xml:id="SamMam_1.1">asti ekā viśālā nā<lb n="3"/>mnī nagarī<sic>ḥ</sic>| tatra
-    dhuraṃdaradevanāmā rājā rājyaṃ pālayati|| tasyām eva nagaryyāṃ ekaḥ kopi <lb n="4"/>devadattaśarmmā
-    brāhmaṇas tiṣṭhati|| eko dvādaśavārṣikas tatsuto vartate|| gopibhaṭṭaśa<lb n="5"/>rmmā|| tena
-    aharnniśaṃ adhyayanaṃ vihāya || anyat kāryyaṃ kimapi naiva kriyate || tat pi<lb n="6"/>trā
-    samyaktayā adhyāpi<sic>ta</sic>shitaḥ||</p>
-  <p xml:id="SamMam_1.2">devadattaśarmmā pratyahaṃ rājasabhāyāṃ gacchati|| tasyāṃ <lb n="7"/>
-    rājasabhāyāṃ anyepi bahavaḥ paṇḍitāḥ vartante|| tadā anena brāhmaṇena ||</p>
-  <p xml:id="SamMam_1.3"> ekasmin divase || pu<pb n="2r"/><lb n="1"/>tro pi tatraiva nīya<sic>taḥ</sic>
-    || tadā devadattaśarmaṇā rājñe āśīrvādaḥ kṛtaḥ || tadanantaram || tena go<lb n="2"/>
-    <subst><del rend="overwritten"><gap reason="illegible" quantity="1" unit="chars"/></del><add place="inline">pī</add></subst>bhaṭṭenāpi padyam ekam paṭhitvā nṛpāya <sic>a</sic>śīr
-    ddattā ||</p>
-</text>
-< ~zx/TEI>
+
+            <origin>
+              <origDate calendar="gregorian"/>
+
+            </origin>
+          </history>
+          <additional>
+            <listBibl>
+
+            </listBibl>
+          </additional>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc/>
+
+    <revisionDesc/>
+  </teiHeader>
+  <facsimile>
+  </facsimile>
+  <text>
+    <lg xml:id="SamMam_0.1">
+      <pb n="1v" facs="dscn0482"/>
+      <lb n="1"/>
+      <l>natvā kayościc caraṇāravindaṃ saṃbhāvya vāṇīś ca gurūpadiṣṭāḥ||</l>
+      <l>vināpi <lb n="2"/>kurvve bahubhiḥ prayāsair gīrvāṇavānīnipuṇān kiśorān||1||</l>
+    </lg>
+    <p xml:id="SamMam_1.1">asti ekā viśālā nā<lb n="3"/>mnī nagarī<sic>ḥ</sic>| tatra
+      dhuraṃdaradevanāmā rājā rājyaṃ pālayati|| tasyām eva nagaryyāṃ ekaḥ kopi <lb n="4"/>devadattaśarmmā
+      brāhmaṇas tiṣṭhati|| eko dvādaśavārṣikas tatsuto vartate|| gopibhaṭṭaśa<lb n="5"/>rmmā|| tena
+      aharnniśaṃ adhyayanaṃ vihāya || anyat kāryyaṃ kimapi naiva kriyate || tat pi<lb n="6"/>trā
+      samyaktayā adhyāpi<sic>ta</sic>shitaḥ||</p>
+    <p xml:id="SamMam_1.2">devadattaśarmmā pratyahaṃ rājasabhāyāṃ gacchati|| tasyāṃ <lb n="7"/>
+      rājasabhāyāṃ anyepi bahavaḥ paṇḍitāḥ vartante|| tadā anena brāhmaṇena ||</p>
+    <p xml:id="SamMam_1.3"> ekasmin divase || pu<pb n="2r"/><lb n="1"/>tro pi tatraiva nīya<sic>taḥ</sic>
+      || tadā devadattaśarmaṇā rājñe āśīrvādaḥ kṛtaḥ || tadanantaram || tena go<lb n="2"/>
+      <subst><del rend="overwritten"><gap reason="illegible" quantity="1" unit="chars"/></del><add place="inline">pī</add></subst>bhaṭṭenāpi padyam ekam paṭhitvā nṛpāya <sic>a</sic>śīr
+      ddattā ||</p>
+  </text>
+</TEI>
