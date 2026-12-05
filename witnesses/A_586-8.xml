@@ -102,22 +102,28 @@
   <facsimile>
   </facsimile>
   <text>
-    <lg xml:id="SamMam_0.1">
+    <lg xml:id="SamMam_1.shloka-1">
       <pb n="1v" facs="dscn0482"/>
       <lb n="1"/>
       <l>natvā kayościc caraṇāravindaṃ saṃbhāvya vāṇīś ca gurūpadiṣṭāḥ||</l>
       <l>vināpi <lb n="2"/>kurvve bahubhiḥ prayāsair gīrvāṇavānīnipuṇān kiśorān||1||</l>
     </lg>
     <p xml:id="SamMam_1.1">asti ekā viśālā nā<lb n="3"/>mnī nagarī<sic>ḥ</sic>| tatra
-      dhuraṃdaradevanāmā rājā rājyaṃ pālayati|| tasyām eva nagaryyāṃ ekaḥ kopi <lb n="4"/>devadattaśarmmā
-      brāhmaṇas tiṣṭhati|| eko dvādaśavārṣikas tatsuto vartate|| gopibhaṭṭaśa<lb n="5"/>rmmā|| tena
-      aharnniśaṃ adhyayanaṃ vihāya || anyat kāryyaṃ kimapi naiva kriyate || tat pi<lb n="6"/>trā
+      dhuraṃdaradevanāmā rājā rājyaṃ pālayati|| tasyām eva nagaryyāṃ ekaḥ kopi <lb n="4"/>
+      <persName xml:id="Devadatta">devadattaśarmmā</persName> brāhmaṇas tiṣṭhati|| eko
+      dvādaśavārṣikas tatsuto vartate|| <persName xml:id="Gopibhatta">gopibhaṭṭaśa<lb n="5"/>rmmā</persName>||
+      tena aharnniśaṃ adhyayanaṃ vihāya || anyat kāryyaṃ kimapi naiva kriyate || tat pi<lb n="6"/>trā
       samyaktayā adhyāpi<sic>ta</sic>shitaḥ||</p>
     <p xml:id="SamMam_1.2">devadattaśarmmā pratyahaṃ rājasabhāyāṃ gacchati|| tasyāṃ <lb n="7"/>
       rājasabhāyāṃ anyepi bahavaḥ paṇḍitāḥ vartante|| tadā anena brāhmaṇena ||</p>
     <p xml:id="SamMam_1.3"> ekasmin divase || pu<pb n="2r"/><lb n="1"/>tro pi tatraiva nīya<sic>taḥ</sic>
-      || tadā devadattaśarmaṇā rājñe āśīrvādaḥ kṛtaḥ || tadanantaram || tena go<lb n="2"/>
-      <subst><del rend="overwritten"><gap reason="illegible" quantity="1" unit="chars"/></del><add place="inline">pī</add></subst>bhaṭṭenāpi padyam ekam paṭhitvā nṛpāya <sic>a</sic>śīr
-      ddattā ||</p>
+      || tadā <persName xml:id="Devadatta">devadattaśarmaṇā</persName> rājñe āśīrvādaḥ kṛtaḥ ||
+      tadanantaram || tena <persName xml:id="Gopibhatta">go<lb n="2"/>
+        <subst><del rend="overwritten"><gap reason="illegible" quantity="1" unit="chars"/></del><add place="inline"><sic>pī</sic></add></subst>bhaṭṭenāpi</persName>
+      padyam ekam paṭhitvā nṛpāya <sic>a</sic>śīr ddattā ||</p>
+    <lg xml:id="SamMam_1.shloka-2">
+      <l>virāja rāja putrārer nnāmākṣaracatuṣṭaye <lb n="3"/>||</l>
+      <l>pūrvārddhaṃ tava śātrūṇāṃ parārdhaṃ tava veśmani ||2||</l>
+    </lg>
   </text>
 </TEI>
