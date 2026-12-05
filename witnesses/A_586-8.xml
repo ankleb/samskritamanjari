@@ -102,7 +102,7 @@
   <facsimile>
   </facsimile>
   <text>
-    <lg xml:id="SamMam_1.shloka-1">
+    <lg xml:id="SamMam_1.0.shloka_1">
       <pb n="1v" facs="dscn0482"/>
       <lb n="1"/>
       <l>natvā kayościc caraṇāravindaṃ saṃbhāvya vāṇīś ca gurūpadiṣṭāḥ||</l>
@@ -121,9 +121,54 @@
       tadanantaram || tena <persName xml:id="Gopibhatta">go<lb n="2"/>
         <subst><del rend="overwritten"><gap reason="illegible" quantity="1" unit="chars"/></del><add place="inline"><sic>pī</sic></add></subst>bhaṭṭenāpi</persName>
       padyam ekam paṭhitvā nṛpāya <sic>a</sic>śīr ddattā ||</p>
-    <lg xml:id="SamMam_1.shloka-2">
+    <lg xml:id="SamMam_1.4.shloka_2">
       <l>virāja rāja putrārer nnāmākṣaracatuṣṭaye <lb n="3"/>||</l>
       <l>pūrvārddhaṃ tava śātrūṇāṃ parārdhaṃ tava veśmani ||2||</l>
     </lg>
+    <p xml:id="SamMam_1.5">etat padyaṃ paṭhitvā rājñe āśirvādaḥ kṛtaḥ <lb n="4"/>|| tato rājñā
+      brāhmaṇasyāgre praśnaḥ kṛtaḥ||</p>
+    <p xml:id="SamMam_1.6">aho <persName xml:id="Devadatta">devadattaśarmman</persName> ko yaṃ bālaḥ
+      ||</p>
+    <p xml:id="SamMam_1.7"><persName xml:id="Devadatta">devada<lb n="5"/>ttaśarmmaṇā</persName>
+      uktam ||</p>
+    <p xml:id="SamMam_1.8">rājan mamāyaṃ tanayaḥ</p>
+    <p xml:id="SamMam_1.9">rājñā uktam</p>
+    <p xml:id="SamMam_1.10">bālas tu sa samīcī<lb n="6"/>no vartate || anena <sic>adhyanaṃ</sic> kriyate vā
+      na vā ||</p>
+    <p xml:id="SamMam_1.11">brāhmaṇenoktam ||</p>
+    <p xml:id="SamMam_1.12">rājan etasya <lb n="7"/>kāryyaṃ adhyayanam eva || anyat kimapi nāsti ||
+      etasya buddhiḥ atīva samīcī<pb n="2v"/><lb n="1"/>nā varate || mayā<unclear>grat</unclear>
+      adhyāpyate tat sahasā <unclear>yoddhuṃ</unclear> śakyate || prathamataḥ <title>siddhāntakau<lb
+          n="2"/>mudyā</title> adhyayanaṃ || <title>siddhāntakaumudī</title>sanāotikṛtā ||
+      tadanantaram || <title>raghuvaṃśa<lb n="3"/>kāvyaṃ</title> paṭhitam || tadanantaram || <title>bhāravīyakāvyam</title>
+      paṭhitam || tataḥ param || <title>māgha<lb n="4"/>kāvyaṃ</title> paṭhitam || tadanantaram || <title>naiṣadhakāvyaṃ</title>
+      paṭhitam || tadapi paryyavasitam <lb n="5"/>|| idānīṃ <title>manoramāyāṃ</title> adhyayanaṃ
+      kṛtvā sthitaḥ || atha ca <title>piṅgale</title> pi adhyayanaṃ <lb n="6"/>kṛtaṃ sthitaṃ || ayaṃ
+      bālaḥ ślokanirmāṇe pi samartho sti || ata eva śrīmato <lb n="7"/>sabhāyāṃ ayaṃ mayā ānītaḥ ||
+      anena yat padyaṃ paṭhitvā || bhava<unclear reason="obscured">dya</unclear>ḥ āśīrvādaḥ <pb
+        n="3r"/><lb n="1"/>kṛtaḥ || tat padyaṃ anenaiva racitaṃ sthitaṃ ||</p>
+    <p xml:id="SamMam_1.13">brāhmaṇena ity ukte sati || bhaṭṭārakaḥ atīva pra<lb n="2"/>sanno jātaḥ
+      || bhaṭṭārakenoktaṃ ||</p>
+    <p xml:id="SamMam_1.14">dhannyo yaṃ tava putraḥ || svalpe vayasi bahutaraṃ adhītaṃ <lb n="3"/>||
+      etasya kiṃ nāmadheyaṃ ||</p>
+    <p xml:id="SamMam_1.15">brāhmaṇenoktaṃ</p>
+    <p xml:id="SamMama_1.16"><persName xml:id="Gopibhatta">gopī bhaṭṭa</persName> iti || etasya
+      śarma vartate ||</p>
+    <p xml:id="SamMam_1.17">rājñā<lb n="4"/>uktaṃ</p>
+    <p xml:id="SamMam_1.18">bho <persName xml:id="Gopibhatta">gopībhaṭṭa</persName> kīdṛśaṃ padyaṃ
+      bhavatā racitaṃ punaḥ paṭhanīyaṃ</p>
+    <p xml:id="SamMam_1.19">iti rājñā ukte sati <lb n="5"/>|| tena virāja rājaputretyādi padyaṃ
+      paṭhitaṃ || tadanantaram || sarveṣāṃ paṇḍitānāṃ sukhā<lb n="6"/>valokanaṃ kṛtvā uktaṃ ||</p>
+    <p xml:id="SamMam_1.20">bho bho paṇḍitāḥ arbhakena mayā racitaṃ padyaṃ || paṭhitan tu na <lb
+        n="7"/>bhavati || tathāpi etasya āśayo bhvadbhir <unclear reason="eccentric_ductus">bbuddh</unclear>o
+      vā na vā ||</p>
+    <p xml:id="SamMam_1.21">iti tena ukte sati || sa <pb n="3r"/><lb n="1"/>rvaiḥ paṃḍitair vicāraḥ
+      kṛtaḥ || ślokasyāśayaḥ kenāpi na <sic>ddhaḥ</sic> || tadā'nenoktam ||</p>
+    <p xml:id="SamMam_1.22">etat pa<lb n="2"/>dyaṃ || mayālāpyate bhavadbhiḥ śrotavyaṃ || ity
+      utkālāpitaṃ || vīnāṃ pakṣīṇāṃ rājā ga<lb n="3"/>ruḍaḥ || tasya rājā kṛṣṇaḥ || tasya putraḥ
+      kāmaḥ || tasya ariḥ || mṛtyuñjayaḥ || asya nāmā<lb n="4"/>kṣaracatuṣṭaye || <sic>pūrvā</sic> mṛtyuḥ
+      tava śatrūṇāṃ bhavatu || parārddhaṃ jayaḥ || tava veśmani astu || <lb n="5"/>etāvān eva arthaḥ
+      ||</p>
+    <p xml:id="SamMam_1.23">iti tena śloke lāpite sati bhūyaḥ atīva prasanno jātaḥ || </p>
   </text>
 </TEI>
