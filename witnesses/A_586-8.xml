@@ -117,7 +117,7 @@
     <p xml:id="SamMam_1.2">devadattaśarmmā pratyahaṃ rājasabhāyāṃ gacchati|| tasyāṃ <lb n="7"/>
       rājasabhāyāṃ anyepi bahavaḥ paṇḍitāḥ vartante|| tadā anena brāhmaṇena ||</p>
     <p xml:id="SamMam_1.3"> ekasmin divase || pu<pb n="2r"/><lb n="1"/>tro pi tatraiva nīya<sic>taḥ</sic>
-      || tadā <persName xml:id="Devadatta">devadattaśarmaṇā</persName> rājñe āśīrvādaḥ kṛtaḥ || tadanantaram || tena
+      || tadā <persName ref="Devadatta">devadattaśarmaṇā</persName> rājñe āśīrvādaḥ kṛtaḥ || tadanantaram || tena
       <persName xml:id="Gopibhatta">go<lb n="2"/>
         <subst><del rend="overwritten"><gap reason="illegible" quantity="1" unit="chars"/></del><add place="inline"><sic>pī</sic></add></subst>bhaṭṭenāpi</persName>
       padyam ekam paṭhitvā nṛpāya <sic>a</sic>śīr ddattā ||</p>
