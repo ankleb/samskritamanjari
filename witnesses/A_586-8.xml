@@ -96,7 +96,28 @@
       </sourceDesc>
     </fileDesc>
     <encodingDesc/>
-
+    <profileDesc>
+      <particDesc>
+        <listPerson>
+          <person xml:id="Devadatta">
+            <persName xml:lang="sa">Devadattaśarman</persName>
+            <note>Brahmin, father of Gopībhaṭṭa.</note>
+          </person>
+          <person xml:id="Dhuramdhara">
+            <persName xml:lang="sa">Dhuraṃdharadeva</persName>
+            <note>King.</note>
+          </person>
+          <person xml:id="Gopibhatta">
+            <persName xml:lang="sa">Gopībhaṭṭa</persName>
+            <note>Twelve-year-old son of Devadattaśarman.</note>
+          </person>
+          <person xml:id="Candradhvaja">
+            <persName xml:lang="sa">Candradhvaja</persName>
+            <note>Son of king Dhuraṃdharadeva.</note>
+          </person>
+        </listPerson>
+      </particDesc>
+    </profileDesc>
     <revisionDesc/>
   </teiHeader>
   <facsimile>
@@ -117,7 +138,7 @@
     <p xml:id="SamMam_1.2">devadattaśarmmā pratyahaṃ rājasabhāyāṃ gacchati|| tasyāṃ <lb n="7"/>
       rājasabhāyāṃ anyepi bahavaḥ paṇḍitāḥ vartante|| tadā anena brāhmaṇena ||</p>
     <p xml:id="SamMam_1.3"> ekasmin divase || pu<pb n="2r"/><lb n="1"/>tro pi tatraiva nīya<sic>taḥ</sic>
-      || tadā <persName ref="Devadatta">devadattaśarmaṇā</persName> rājñe āśīrvādaḥ kṛtaḥ || tadanantaram || tena
+      || tadā <persName xml:id="Devadatta">devadattaśarmaṇā</persName> rājñe āśīrvādaḥ kṛtaḥ || tadanantaram || tena
       <persName xml:id="Gopibhatta">go<lb n="2"/>
         <subst><del rend="overwritten"><gap reason="illegible" quantity="1" unit="chars"/></del><add place="inline"><sic>pī</sic></add></subst>bhaṭṭenāpi</persName>
       padyam ekam paṭhitvā nṛpāya <sic>a</sic>śīr ddattā ||</p>
@@ -212,6 +233,6 @@
     <p xml:id="SamMam_1.48">evaṃ mārgge saṃbhāṣaṇādikaṃ kṛtvā gṛhaṃ prāptam <lb n="3"/>|| tadā
       gṛhābhyaṃtare sarve gatāḥ ||</p>
     <p xml:id="SamMam_1.49">candradhvajenoktaṃ ||</p>
-    <p xml:id="SamMam_1.50">śrīmato vśma atīva ramaṇīyaṃ varta<lb n="4"/>te ||</p>
+    <p xml:id="SamMam_1.50">śrīmato veśma atīva ramaṇīyaṃ varta<lb n="4"/>te ||</p>
   </text>
 </TEI>
